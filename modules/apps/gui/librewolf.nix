@@ -30,32 +30,7 @@
 
         profiles.main = {
           isDefault = true;
-          extensions = {
-            force = true;
-            settings = {
-              "*".settings.installation_mode = "blocked";
-              "addon@darkreader.org".settings = {
-                install_url = "https://addons.mozilla.org/firefox/downloads/latest/darkreader/latest.xpi";
-                installation_mode = "force_installed";
-              };
-              "uBlock0@raymondhill.net".settings = {
-                install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
-                installation_mode = "force_installed";
-              };
-              "jid1-MnnxcxisBPnSXQ@jetpack".settings = {
-                install_url = "https://addons.mozilla.org/firefox/downloads/latest/privacy-badger17/latest.xpi";
-                installation_mode = "force_installed";
-              };
-              "keepassxc-browser@keepassxc.org".settings = {
-                install_url = "https://addons.mozilla.org/firefox/downloads/latest/keepassxc-browser/latest.xpi";
-                installation_mode = "force_installed";
-              };
-              "@testpilot-containers".settings = {
-                install_url = "https://addons.mozilla.org/firefox/downloads/latest/multi-account-containers/latest.xpi";
-                installation_mode = "force_installed";
-              };
-            };
-          };
+          extensions.force = true;
           search = {
             force = true;
             default = "ddg";
@@ -96,6 +71,26 @@
               "Startpage"
               "Wikipedia (en)"
             ];
+          };
+
+          ExtensionSettings = {
+            "addon@darkreader.org" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/darkreader/latest.xpi";
+              installation_mode = "force_installed";
+            };
+            "uBlock0@raymondhill.net" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
+              installation_mode = "force_installed";
+            };
+            "keepassxc-browser@keepassxc.org" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/keepassxc-browser/latest.xpi";
+              installation_mode = "force_installed";
+            };
+            "@testpilot-containers" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/multi-account-containers/latest.xpi";
+              installation_mode = "force_installed";
+            };
+
           };
         };
 
