@@ -348,11 +348,11 @@
         "nixvim": "nixvim"
       },
       "locked": {
-        "lastModified": 1796211137,
-        "narHash": "sha256-8echXRjH+vahvB4wAZWu8iKuA08WFl2oA6pIGZ4JWlU=",
+        "lastModified": 1796481962,
+        "narHash": "sha256-XXUzv7yR2tpEjGwi7f4+ODc3kWNFQiqM4PBoAZ1gAPM=",
         "ref": "refs/heads/main",
-        "rev": "bc352e29084759398101b5a1d00deb2e7bddac2c",
-        "revCount": 148,
+        "rev": "8055563e8616657baefd8e024b7cc0fb0f6db3af",
+        "revCount": 150,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kyvim.git"
       },
@@ -424,11 +424,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794943345,
-        "narHash": "sha256-1d33ym1V/UxX9pcNbrpG0/P8riFHE8VuVAc3T8WN52I=",
+        "lastModified": 1796442931,
+        "narHash": "sha256-TqEYVphr9p7RNjDvKvQvd3O+Us1c2eGW1eFLfx7zp/0=",
         "owner": "nix-community",
         "repo": "nixvim",
-        "rev": "b67578f451bd779e79ec42f8153a403421a4b266",
+        "rev": "070b345db450ac19f7da2c2782c4af59740d5872",
         "type": "github"
       },
       "original": {
