@@ -288,11 +288,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796614318,
-        "narHash": "sha256-xQ4Dii9LJ48oXDR0ZcXVG7R7klA/Ixf4W7S8BLujFXU=",
+        "lastModified": 1796745975,
+        "narHash": "sha256-SmC9x42+kTFC+/TxNkLOkYD3D0MdMxz/6go9AQ1sraQ=",
         "ref": "refs/heads/main",
-        "rev": "a631c9630e67058d7af593c80220bcac2201f3f5",
-        "revCount": 150,
+        "rev": "29e61055b6315b52638b7e0884b2e988721ccf84",
+        "revCount": 151,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu.git"
       },
@@ -318,11 +318,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796614393,
-        "narHash": "sha256-NeBafiYk9XAWaNcJSsAgHxLejxgYOv5/Cq4+ZgL7/z4=",
+        "lastModified": 1796697163,
+        "narHash": "sha256-75s0nu3gj1BkmBmpMJES/PDGuR1gkBFqgLv5hxtaWnw=",
         "ref": "refs/heads/main",
-        "rev": "c4e59db6b16e99be7effafa77e48627170c29d91",
-        "revCount": 111,
+        "rev": "7b73ac275e53e48b559476d67a54ecad77ac2a17",
+        "revCount": 112,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu-extras.git"
       },
