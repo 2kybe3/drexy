@@ -64,11 +64,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796614330,
-        "narHash": "sha256-yTi62mytQIDifJtowajBambx/QbnkRTD5MYguosC2gc=",
+        "lastModified": 1796776324,
+        "narHash": "sha256-hO3VPyDUd+62oMf85ZxxmZo9GEr/l/o6mQEo29MzFo8=",
         "ref": "refs/heads/main",
-        "rev": "5b401470d255173ff2372e0a1c2d858d22bdaa54",
-        "revCount": 28,
+        "rev": "091c52902a713abe39332e7488a50d3499394d13",
+        "revCount": 30,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/basenix.git"
       },
@@ -224,11 +224,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796710576,
-        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
+        "lastModified": 1796790674,
+        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
+        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
         "type": "github"
       },
       "original": {
@@ -288,11 +288,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796745975,
-        "narHash": "sha256-SmC9x42+kTFC+/TxNkLOkYD3D0MdMxz/6go9AQ1sraQ=",
+        "lastModified": 1796769128,
+        "narHash": "sha256-7J1xtCVGFaX9tiu0EJyFVX3dpXixkvCYiYid+wGaH6Y=",
         "ref": "refs/heads/main",
-        "rev": "29e61055b6315b52638b7e0884b2e988721ccf84",
-        "revCount": 151,
+        "rev": "f4f9af9c8ac44080d1c4aaea3930db63b2b4255b",
+        "revCount": 152,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu.git"
       },
@@ -318,11 +318,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796697163,
-        "narHash": "sha256-75s0nu3gj1BkmBmpMJES/PDGuR1gkBFqgLv5hxtaWnw=",
+        "lastModified": 1796783564,
+        "narHash": "sha256-+lVcJc0q00wv72EheI42h+bGdwTNUYXTKpvlm0i4Knc=",
         "ref": "refs/heads/main",
-        "rev": "7b73ac275e53e48b559476d67a54ecad77ac2a17",
-        "revCount": 112,
+        "rev": "89fa060bd0f69b2c552c995a04f3503c956c13d2",
+        "revCount": 114,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu-extras.git"
       },
@@ -383,11 +383,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796307004,
-        "narHash": "sha256-wy405DRaPEGhNwaBtRLZQCSsyqvfelMXIAlUyd0pJ8w=",
-        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
+        "lastModified": 1796459985,
+        "narHash": "sha256-+2kT6bjR0z5bCswO6UMaAQu2JEJRCdq3rh2vPLXcG0g=",
+        "rev": "81aaf405385a4a2b475fa9983647adf5e057f87b",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1135301.9166c1c574e3/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1136551.81aaf405385a/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -492,11 +492,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796734815,
-        "narHash": "sha256-16u9PWMkrOfMsOO8p2urejRYNYy7N71Dotu7C5t1x08=",
+        "lastModified": 1796826847,
+        "narHash": "sha256-YDaJSc5ZB3oIet8ib5qS0VUgVzPXY9R96CQ+pA+VtP0=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "00937cecb042acd8f76a06824f4af5c2fad1b043",
+        "rev": "0e754f122e4ba67a11066ca5e6c469e421a083cc",
         "type": "github"
       },
       "original": {
@@ -588,11 +588,11 @@
         "tinted-zed": "tinted-zed"
       },
       "locked": {
-        "lastModified": 1796333424,
-        "narHash": "sha256-EL5vU9eD5SHjqjgd7XnTiAUGw2YQWBXVftq3Q709tFw=",
+        "lastModified": 1796772142,
+        "narHash": "sha256-36R2EmHGmBeV716Au00MlA5Jwnf3nPrmLb2u4BNghdQ=",
         "owner": "nix-community",
         "repo": "stylix",
-        "rev": "2cb86ec704362b44bac4e3659af05f0b7c875217",
+        "rev": "e58bc9045048a20e8e69198b698924c3eac045e5",
         "type": "github"
       },
       "original": {
