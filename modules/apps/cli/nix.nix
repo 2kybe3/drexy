@@ -11,6 +11,7 @@
         nix-output-monitor
         attic-client
         nix-update
+        rom
       ];
 
       sops.secrets = {
