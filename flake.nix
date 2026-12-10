@@ -83,6 +83,13 @@
       flake = false;
     };
 
+    # references
+
+    infra = {
+      url = "git+https://git.kybe.xyz/2kybe3/infra.git";
+      flake = false;
+    };
+
     # personal tools
 
     kyvim = {
