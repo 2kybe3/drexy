@@ -20,6 +20,14 @@ in
     };
 
     services.nebula.networks.kybe = {
+      firewall.outbound = [
+        {
+          host = "any";
+          port = "any";
+          proto = "any";
+        }
+      ];
+      # general
       staticHostMap."10.100.0.1" = [ "lighthouse.internal.kybe.xyz:4242" ];
       lighthouses = [
         "10.100.0.1"
