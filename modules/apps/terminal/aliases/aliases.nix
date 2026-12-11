@@ -20,7 +20,7 @@
         nd = "nix develop -c $SHELL";
         flake-update = "nix flake update --flake .";
         switchy = "sudo nixos-rebuild switch --flake ${nixConfigPath}#$(hostname)";
-        rommy = "switchy --log-format internal-json 2>&1 | ${lib.getExe pkgs.rom}";
+        switchyy = "switchy --log-format internal-json 2>&1 | ${lib.getExe pkgs.rom}";
         collect-garbage = "sudo nix-collect-garbage -d; nix-collect-garbage -d";
       };
     };

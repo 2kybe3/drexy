@@ -27,10 +27,11 @@ in
           proto = "any";
         }
       ];
+
       # general
-      staticHostMap."10.100.0.1" = [ "lighthouse.internal.kybe.xyz:4242" ];
+      staticHostMap."10.42.0.1" = [ "lighthouse.internal.kybe.xyz:4242" ];
       lighthouses = [
-        "10.100.0.1"
+        "10.42.0.1"
       ];
 
       # cert

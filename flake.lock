@@ -64,11 +64,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796776324,
-        "narHash": "sha256-hO3VPyDUd+62oMf85ZxxmZo9GEr/l/o6mQEo29MzFo8=",
+        "lastModified": 1797003558,
+        "narHash": "sha256-88Wjql8rwRv6sKXAmrFmwzF569xGmBf9qMnhgA6/pRY=",
         "ref": "refs/heads/main",
-        "rev": "091c52902a713abe39332e7488a50d3499394d13",
-        "revCount": 30,
+        "rev": "c0593d6094df35f562701820fae2c727d571d69d",
+        "revCount": 31,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/basenix.git"
       },
@@ -274,11 +274,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1796931237,
-        "narHash": "sha256-8zD0x63xNAXruwzeUTDwvqRe0ak+zYrGUV6zcGLUXjQ=",
+        "lastModified": 1797018848,
+        "narHash": "sha256-LTc1ro5md222UfQ8DKtTvgjCh10ctW9fGjL1114Hcn0=",
         "ref": "refs/heads/main",
-        "rev": "95c311ecf2e32eb1ffc8287d148fd29f23f72507",
-        "revCount": 374,
+        "rev": "30697670206a188be86bcc68c2594a453a97fa1a",
+        "revCount": 399,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
@@ -304,11 +304,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796850778,
-        "narHash": "sha256-uCA85ol/lSfP5GG6/r3M5OUcKksc+yS2dVxYgJTGGBw=",
+        "lastModified": 1797006790,
+        "narHash": "sha256-KRDhLF67sVZpe9XiwqYwe7yjcyM51Zk9PG6RFJU1UXg=",
         "ref": "refs/heads/main",
-        "rev": "fe9a8e0eb09d22fb74e77fa09da91b384c159587",
-        "revCount": 153,
+        "rev": "c680f7ec23e45bbec248f44824445d88df9a1d2a",
+        "revCount": 156,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu.git"
       },
@@ -334,11 +334,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1796850867,
-        "narHash": "sha256-iYy1hExoKMsYLOZNK3Z4R4ljWMQGgOski1uYo4WiScA=",
+        "lastModified": 1797006884,
+        "narHash": "sha256-bFvdpuK/10ihCy7ZHv/0ygvd3MbDDo5vY9xuwbh09Rc=",
         "ref": "refs/heads/main",
-        "rev": "907dfab5834dc004b766cd48555cfa6a3dcf0cee",
-        "revCount": 115,
+        "rev": "160c034949060dffbbcf8195951ddf9270cad378",
+        "revCount": 117,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu-extras.git"
       },
@@ -364,11 +364,11 @@
         "nixvim": "nixvim"
       },
       "locked": {
-        "lastModified": 1796850752,
-        "narHash": "sha256-lzgp65yT4+ZrG6gcldrhlJnj28+RvBIkun9KtvCC59k=",
+        "lastModified": 1797006762,
+        "narHash": "sha256-w3lhTWcD45+zILBFTWny3JOtci8iHZ/PRqMeyZa0jXk=",
         "ref": "refs/heads/main",
-        "rev": "2ee9c6c0f4030c7423c5fd5a1de3da6998034b11",
-        "revCount": 151,
+        "rev": "495d875d8756c3c670e91e72787bba1fa72e2c46",
+        "revCount": 152,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kyvim.git"
       },
@@ -399,11 +399,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-/x8d4PRON8Hla+QqnVZEWD9ltn1/F8QF506et/fsdSc=",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+        "lastModified": 1796878850,
+        "narHash": "sha256-qDlAwzbyYrbYm/PIKYPlpLKOV+fi2da5fuK0QT/69SM=",
+        "rev": "aa994752b26810444f71141fd14eb427c0748824",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1138872.9215894a320d/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1139721.aa994752b268/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -509,11 +509,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796920792,
-        "narHash": "sha256-wDDXfhfm9ncWX2BpKq/OIiEDOtO59VcBGVnmJNZJJMQ=",
+        "lastModified": 1797011676,
+        "narHash": "sha256-KXEAssYuJ2WRdhxEYNBnWWFpcAk7MFJwJxNb5y35FHc=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "33323a2a71411c41414a6cd8e761ec76e436a2cc",
+        "rev": "50e7fb59e4cb12a3371e42eebfb392fe9ffc963d",
         "type": "github"
       },
       "original": {
