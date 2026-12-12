@@ -224,11 +224,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "type": "github"
       },
       "original": {
@@ -334,11 +334,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1797006884,
-        "narHash": "sha256-bFvdpuK/10ihCy7ZHv/0ygvd3MbDDo5vY9xuwbh09Rc=",
+        "lastModified": 1797075175,
+        "narHash": "sha256-1pxVkhwQBIwu+rH4bklrmAK3HqFkRvLl18TAmhJgRpQ=",
         "ref": "refs/heads/main",
-        "rev": "160c034949060dffbbcf8195951ddf9270cad378",
-        "revCount": 117,
+        "rev": "f1d547d4426e2ed250511bea34b4d46f0b5971b1",
+        "revCount": 118,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu-extras.git"
       },
