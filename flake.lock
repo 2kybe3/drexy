@@ -548,11 +548,11 @@
         "rev": "e4dfc8f8107a8ffbe44ba186982e8b7343f651fb",
         "revCount": 1,
         "type": "git",
-        "url": "ssh://git@gitc.kybe.xyz/2kybe3/drexy-secrets.git"
+        "url": "ssh://git@gitc.kybe.xyz:2222/2kybe3/drexy-secrets.git"
       },
       "original": {
         "type": "git",
-        "url": "ssh://git@gitc.kybe.xyz/2kybe3/drexy-secrets.git"
+        "url": "ssh://git@gitc.kybe.xyz:2222/2kybe3/drexy-secrets.git"
       }
     },
     "sops-nix": {

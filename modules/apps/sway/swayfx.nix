@@ -21,7 +21,17 @@
 
       wayland.windowManager.sway = {
         enable = true;
-        package = pkgs.swayfx;
+        package = pkgs.swayfx.override {
+          swayfx-unwrapped = pkgs.swayfx-unwrapped.overrideAttrs (old: {
+            patches = (old.patches or [ ]) ++ [
+              (pkgs.fetchpatch2 {
+                name = "swayfx-unwrapped-handle-LIBINPUT_CONFIG_SCROLL_CIRCULAR";
+                url = "https://github.com/swaywm/sway/commit/1652c54b73f67df17b7b4ab0b0f7048204aa8104.diff";
+                hash = "sha256-0H194yTiqRhJVRRAlD/SxgvVq0Bl46h+vYGb45PYv2U=";
+              })
+            ];
+          });
+        };
 
         checkConfig = false;
 
