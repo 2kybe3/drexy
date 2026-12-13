@@ -30,7 +30,9 @@
             "server" = base // {
               HostName = "ip.kybe.xyz";
             };
-            "gitc.kybe.xyz" = base;
+            "gitc.kybe.xyz" = base // {
+              Port = 2222;
+            };
           };
 
         enableDefaultConfig = false;

@@ -48,7 +48,7 @@
 
     # secret management
     secrets = {
-      url = "git+ssh://git@gitc.kybe.xyz/2kybe3/drexy-secrets.git";
+      url = "git+ssh://git@gitc.kybe.xyz:2222/2kybe3/drexy-secrets.git";
       flake = false;
     };
 
