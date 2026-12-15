@@ -224,11 +224,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797138132,
-        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "lastModified": 1797319809,
+        "narHash": "sha256-T/W6s4fheYYbXMl5tEBDze285vLfC+EenwV7xyW8bRU=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "rev": "e2161c597c8ffcb518c28dd47bbd16db28a7cc9c",
         "type": "github"
       },
       "original": {
@@ -274,11 +274,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1797203584,
-        "narHash": "sha256-k7DMUSyC/D0PPt6RKvb59jc2Qp1OTYhlQXNQvz/gBfQ=",
+        "lastModified": 1797348722,
+        "narHash": "sha256-aQOLPZmLU4pIlYezzZrD9lZzBFNKE9iwMncf1u5mOFE=",
         "ref": "refs/heads/main",
-        "rev": "4a40fc1e295a5882cb5739e8bb6b5778a55fdb08",
-        "revCount": 429,
+        "rev": "35dcf2b8316984ffb3a8664d8641c0f3063e8140",
+        "revCount": 432,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
@@ -304,11 +304,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1797006790,
-        "narHash": "sha256-KRDhLF67sVZpe9XiwqYwe7yjcyM51Zk9PG6RFJU1UXg=",
+        "lastModified": 1797283949,
+        "narHash": "sha256-0EttrBbOsu1xnXTFIO/HTX9rrDPP0TNkqO3B5NFryJM=",
         "ref": "refs/heads/main",
-        "rev": "c680f7ec23e45bbec248f44824445d88df9a1d2a",
-        "revCount": 156,
+        "rev": "0506d8686c9cf61541869bb0ff6ca850a0faac82",
+        "revCount": 157,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu.git"
       },
@@ -399,11 +399,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797024251,
-        "narHash": "sha256-xAEEzGwcA8fmOi+Ru9FYV3NxOk5dY4TaR9F99weRPB4=",
-        "rev": "5845f98838c97f955775009bea141c8e442b692c",
+        "lastModified": 1797256537,
+        "narHash": "sha256-Cgxxxm9EB9jTt3/FJOT5jAc2Dqi0uwKp9qDfQN5aQyA=",
+        "rev": "898d20eb25585b8c1943adfe41b3da52a14f4575",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1140914.5845f98838c9/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1142587.898d20eb2558/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -509,11 +509,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797267994,
-        "narHash": "sha256-pE17kWMafXLEPPWqnKJI7JBbLxuxdnA8SSkUrhmpEcs=",
+        "lastModified": 1797370063,
+        "narHash": "sha256-eUN58efT6bJOnL0VUJiKC3oiAhCUe/hc82OCrCYX+/o=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "4740c1e9f7ac4f135d7944780e1e891f5605a9cd",
+        "rev": "e26da0b6ef2c5113ebfbfb137d1df67d9804a19b",
         "type": "github"
       },
       "original": {
