@@ -16,7 +16,13 @@
         oh-my-zsh.enable = true;
         enableCompletion = false; # old and broken completions
         dotDir = "${config.xdg.configHome}/zsh";
-        initContent = basenix.substitute (builtins.readFile ./zshrc);
+        initContent = /* bash */ ''
+          ${basenix.substitute (builtins.readFile ./zshrc)}
+
+          if [[ -t 0 ]]; then
+            export GPG_TTY="''$(tty)"
+          fi
+        '';
         profileExtra = builtins.readFile ./zshrc;
       };
     };
