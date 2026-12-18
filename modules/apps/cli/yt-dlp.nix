@@ -21,11 +21,7 @@
       programs.yt-dlp = {
         enable = true;
         package = self'.packages.yt-dlp;
-        settings = {
-          downloader = "${lib.getExe pkgs.aria2}";
-          # downloader-args = "aria2c:'-c -x16 -s16'";
-          cookies-from-browser = "firefox";
-        };
+        settings.cookies-from-browser = "firefox";
 
         extraConfig = ''
           --user-agent "Mozilla/5.0 (X11; Linux x86_64; rv:${librewolfVersion}) Gecko/20100101 Firefox/${librewolfVersion}"
