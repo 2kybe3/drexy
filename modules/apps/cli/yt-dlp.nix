@@ -23,7 +23,7 @@
         package = self'.packages.yt-dlp;
         settings = {
           downloader = "${lib.getExe pkgs.aria2}";
-          downloader-args = "aria2c:'-c -x16 -s16'";
+          # downloader-args = "aria2c:'-c -x16 -s16'";
           cookies-from-browser = "firefox";
         };
 
