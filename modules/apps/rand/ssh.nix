@@ -5,12 +5,22 @@
       ...
     }:
     {
-      home.file.".ssh/kybe.pub".source = "${secrets}/home/ssh/kybe.pub";
+      home.file = {
+        ".ssh/kybe.pub".source = "${secrets}/home/ssh/kybe.pub";
+        ".ssh/kybe-old.pub".source = "${secrets}/home/ssh/kybe-old.pub";
+      };
 
-      sops.secrets.kybe-priv-ssh = {
-        sopsFile = "${secrets}/home/ssh/kybe.key";
-        path = ".ssh/kybe";
-        format = "binary";
+      sops.secrets = {
+        kybe-priv-ssh = {
+          sopsFile = "${secrets}/home/ssh/kybe.key";
+          path = ".ssh/kybe";
+          format = "binary";
+        };
+        kybe-old-priv-ssh = {
+          sopsFile = "${secrets}/home/ssh/kybe-old.key";
+          path = ".ssh/kybe-old";
+          format = "binary";
+        };
       };
 
       services.ssh-agent.enable = true;
@@ -31,6 +41,7 @@
               HostName = "ip.kybe.xyz";
             };
             "gitc.kybe.xyz" = base // {
+              User = "git";
               Port = 2222;
             };
           };

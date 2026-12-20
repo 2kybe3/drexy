@@ -274,11 +274,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1797716221,
-        "narHash": "sha256-AKHgPu5NUtdhctWuaEtoVpfQaN4maelTswNoQYlrhsc=",
+        "lastModified": 1797773259,
+        "narHash": "sha256-aNas8ypA5pJsd2Uw0FEfb13RtBGpyetJiCsnVj1cJxY=",
         "ref": "refs/heads/main",
-        "rev": "2beabd81ded8a01b5b5585632468dc5f2a021389",
-        "revCount": 458,
+        "rev": "812809851bfdd13d04499433fba78cf0c2b8f051",
+        "revCount": 459,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
@@ -384,11 +384,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797180189,
-        "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
+        "lastModified": 1797756384,
+        "narHash": "sha256-Bv8nKtl0ILD7Eat593E3jH4DOqHkiimDMb+G9YbQN5A=",
         "owner": "nix-community",
         "repo": "nix-index-database",
-        "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
+        "rev": "4894db370ace3c3b695b176365a012301beff053",
         "type": "github"
       },
       "original": {
@@ -509,11 +509,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797666009,
-        "narHash": "sha256-gPhZtT84P9Pfr4iiGoQPn3jgxgXrdl/mejqc9wBjgiU=",
+        "lastModified": 1797752985,
+        "narHash": "sha256-7OztTGEjvu6ZBxzPvShvTuGO+hN85R8HHRMrDNWEkFQ=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "de366177c8e99842f0abb5cc74fcff8dadda5e9e",
+        "rev": "61811966f23788444354669db4eaaa843e5a45fb",
         "type": "github"
       },
       "original": {
@@ -542,11 +542,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1792621360,
-        "narHash": "sha256-5KzAcPScM6jlzSwRzHxU3HwmuaPTxuTRfVreg/Dk/2Y=",
+        "lastModified": 1797773276,
+        "narHash": "sha256-P9nEfApD1pXQEUPeaItvnfN6iac+it5hLRbhB58adFc=",
         "ref": "refs/heads/main",
-        "rev": "e4dfc8f8107a8ffbe44ba186982e8b7343f651fb",
-        "revCount": 1,
+        "rev": "f1dbf956c4fc88c4acd8e09148b48298ae85e1ad",
+        "revCount": 2,
         "type": "git",
         "url": "ssh://git@gitc.kybe.xyz:2222/2kybe3/drexy-secrets.git"
       },
@@ -562,11 +562,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796436265,
-        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+        "lastModified": 1796704025,
+        "narHash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+        "rev": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
         "type": "github"
       },
       "original": {
