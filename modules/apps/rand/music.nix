@@ -1,14 +1,17 @@
 {
   flake.homeModules.kybe =
     {
-
       pkgs,
+      basenix,
       ...
     }:
     {
-      home.packages = [
-        pkgs.supersonic
-      ];
+      home = {
+        file.".config/supersonic/themes/kybe.toml".source = basenix.supersonicTheme "kybe";
+        packages = [
+          pkgs.supersonic
+        ];
+      };
 
       services = {
         mpd-mpris.enable = true;
