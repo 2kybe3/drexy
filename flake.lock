@@ -64,11 +64,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1797608732,
-        "narHash": "sha256-nEjbi9ZcNhQkOq9kbgapW4GOufzyD3vWjdcjnFIyiaA=",
+        "lastModified": 1797967897,
+        "narHash": "sha256-f9SVz9PgcINeuO65hjT18SiXuNZLg3dKoGKEdQhjwE0=",
         "ref": "refs/heads/main",
-        "rev": "dfbac9809f4a2eb345508ac60119118bc0b28a0d",
-        "revCount": 33,
+        "rev": "fd77a1b8fe56ee8060fbd99fc5dde7484ebd1c46",
+        "revCount": 34,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/basenix.git"
       },
@@ -274,11 +274,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1797946432,
-        "narHash": "sha256-qWVMf5kdIOGtOQcs2Lj/Rs50HU9iHjxHvWCX1wjbzcE=",
+        "lastModified": 1797985863,
+        "narHash": "sha256-wXxH0WiFmv4sRe/wAeCiXlKnDXKduUpF8KvrimNtlMw=",
         "ref": "refs/heads/main",
-        "rev": "7e8851dd36ed5103a0030254d4bdf341047e24b2",
-        "revCount": 473,
+        "rev": "0f1b5332618f139e9d483452c5b1eee417ea0977",
+        "revCount": 475,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
@@ -304,11 +304,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1797903091,
-        "narHash": "sha256-aGlIkKdPWM60TwbupSmJORrPLQ7ndoqjvSrWoFLjB5c=",
+        "lastModified": 1798029090,
+        "narHash": "sha256-VaAFF7DY84ArdTYswXuHYD9LR9CM/EiP+BKy5/Zqq6g=",
         "ref": "refs/heads/main",
-        "rev": "0fa714f8671764964f7bb14aab0468c2c8990d6e",
-        "revCount": 163,
+        "rev": "e4e0c8a628d9ff025240cdbdb8aa4600aa9bfee7",
+        "revCount": 166,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu.git"
       },
@@ -334,11 +334,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1797611936,
-        "narHash": "sha256-PWnDRLBzXtNLt1aRq+lYRp8uxbHpRbawu7s4xvhBNbQ=",
+        "lastModified": 1798029158,
+        "narHash": "sha256-8SPK/H5jKj4RqE+fOmQFp6kvPNy2lh2IzrR/S2XD4ko=",
         "ref": "refs/heads/main",
-        "rev": "f3e9898922ac674a3d2520f2b4a1660c0261f6a5",
-        "revCount": 120,
+        "rev": "281fc1b4cc0af88b4131f5ac0f39c5617964be65",
+        "revCount": 123,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/kymenu-extras.git"
       },
@@ -509,11 +509,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797928851,
-        "narHash": "sha256-pXkQXqGyuZ4H110nYi+pavdaaCNVsfbCxShLK3Ay378=",
+        "lastModified": 1798014919,
+        "narHash": "sha256-4m/NAlL71jUFV8QtEXgkGdoc/516M5gFCFRbtz29cYs=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "89ad41d86bb5421d52198948dcbaf30279c071cc",
+        "rev": "cbb147b0c1ba528cf4cf888be59d4b236ed0c59f",
         "type": "github"
       },
       "original": {

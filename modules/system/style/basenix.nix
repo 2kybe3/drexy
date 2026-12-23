@@ -2,7 +2,7 @@
 { inputs, ... }:
 let
   # https://github.com/tinted-theming/schemes/tree/spec-0.11/base24
-  themeFile = "${inputs.basenix.inputs.schemas}/base16/gruvbox-material-dark-hard.yaml";
+  themeFile = "${inputs.basenix.inputs.schemas}/base24/abyssal.yaml";
   theme = null;
 in
 {
