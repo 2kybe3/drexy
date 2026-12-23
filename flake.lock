@@ -64,11 +64,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1798049899,
-        "narHash": "sha256-Ygt2LZeiOvhug0S5ICVKWjcaMH2qfQik/MkkHCyB4d4=",
+        "lastModified": 1798062428,
+        "narHash": "sha256-Z+MVSbBqQyjJiYXAI+3v0V/0kKk/pbxdBhkpI2hHQpM=",
         "ref": "refs/heads/main",
-        "rev": "9721a090d05e6677b0323a22e3e246800c7832ef",
-        "revCount": 39,
+        "rev": "90a2118e8087115af7b55cc1f1f385b66af070bf",
+        "revCount": 41,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/basenix.git"
       },
