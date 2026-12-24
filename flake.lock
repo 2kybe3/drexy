@@ -64,11 +64,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1798143866,
-        "narHash": "sha256-Wc+DzGHMa2bIbBaCASBKH1clCGYYnHfXmw5cv3vFSJ8=",
+        "lastModified": 1798155283,
+        "narHash": "sha256-uYgoD7OE9sOgonZ8z4Q8XZv0ZVNsHVJXtMG8JclMwQ8=",
         "ref": "refs/heads/main",
-        "rev": "5c798dbc890e6c3efb5f37c307fb42ca8ae1866e",
-        "revCount": 43,
+        "rev": "4763382383e3b926fff8e6cc8d2fea80684d7989",
+        "revCount": 44,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/basenix.git"
       },
@@ -274,11 +274,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1797985863,
-        "narHash": "sha256-wXxH0WiFmv4sRe/wAeCiXlKnDXKduUpF8KvrimNtlMw=",
+        "lastModified": 1798149929,
+        "narHash": "sha256-E3T8ilQFIFGqw97zgD8zgsL9C5BESlz360ijsKMKW7s=",
         "ref": "refs/heads/main",
-        "rev": "0f1b5332618f139e9d483452c5b1eee417ea0977",
-        "revCount": 475,
+        "rev": "adf58cf3952883ae17de7486b6d3149afb1d8c79",
+        "revCount": 477,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
