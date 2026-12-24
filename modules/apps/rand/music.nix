@@ -7,7 +7,7 @@
     }:
     {
       home = {
-        file.".config/supersonic/themes/kybe.toml".source = basenix.supersonicTheme "kybe";
+        file.".config/supersonic/themes/kybe.toml".source = basenix.themes.supersonicTheme "kybe";
         packages = [
           pkgs.supersonic
         ];

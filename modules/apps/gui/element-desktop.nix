@@ -9,12 +9,8 @@
         enable = true;
         settings = {
           default_server_config = {
-            "m.homeserver" = {
-              base_url = "https://matrix.kybe.xyz";
-            };
-            "org.matrix.msc3575.proxy" = {
-              url = "https://matrix.kybe.xyz";
-            };
+            "m.homeserver".base_url = "https://matrix.kybe.xyz";
+            "org.matrix.msc3575.proxy".url = "https://matrix.kybe.xyz";
           };
           features = {
             feature_latex_maths = true;
