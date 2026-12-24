@@ -2,7 +2,10 @@
   flake.nixosModules.system = { lib, ... }: {
     time.timeZone = "Europe/Berlin";
 
-    security.polkit.enable = true;
+    security = {
+      polkit.enable = true;
+      protectKernelImage = true;
+    };
 
     services = {
       gnome.gnome-keyring.enable = true;
