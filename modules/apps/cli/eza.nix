@@ -1,9 +1,12 @@
 {
-  flake.homeModules.kybe.programs.eza = {
-    enable = true;
-    enableZshIntegration = true;
+  flake.homeModules.kybe = { pkgs, basenix, ... }: {
+    programs.eza = {
+      enable = true;
+      enableZshIntegration = true;
 
-    git = true;
-    icons = "auto";
+      theme = basenix.themes.eza "kybe";
+      git = true;
+      icons = "auto";
+    };
   };
 }
