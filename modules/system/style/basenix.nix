@@ -7,9 +7,14 @@ let
       theme = "abyssal";
     };
 
+    red-planet = {
+      themeFile = null;
+      theme = "red-planet";
+    };
+
     testing = {
       # https://github.com/tinted-theming/schemes/tree/spec-0.11/base24
-      themeFile = "${inputs.basenix.inputs.schemas}/base24/abyssal.yaml";
+      themeFile = "${inputs.basenix.inputs.schemas}/base24/red-planet.yaml";
       theme = null;
     };
   };
