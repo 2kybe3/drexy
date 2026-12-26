@@ -34,7 +34,7 @@
 
         serviceConfig = {
           Type = "oneshot";
-          ExecStart = "${lib.getExe pkgs.bash} -c 'resolvectl dnsovertls kybe.xyz no; resolvectl dnssec kybe.xyz no; resolvectl domain kybe.xyz ~kybe.xyz ~black.void; resolvectl dns kybe.xyz 10.0.6.1;'";
+          ExecStart = "${lib.getExe pkgs.bash} -c 'resolvectl dnsovertls kybe.xyz no; resolvectl dnssec kybe.xyz no; resolvectl domain kybe.xyz ~kybe.xyz ~black.void; resolvectl dns kybe.xyz 10.0.5.200;'";
         };
       };
 

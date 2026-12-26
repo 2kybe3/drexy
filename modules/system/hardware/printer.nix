@@ -7,8 +7,15 @@
 
     avahi = {
       enable = true;
-      nssmdns4 = true;
       openFirewall = true;
+      nssmdns4 = false;
+    };
+
+    resolved = {
+      enable = true;
+      settings.Resolve = {
+        MulticastDNS = "resolve";
+      };
     };
   };
 }
