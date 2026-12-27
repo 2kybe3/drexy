@@ -1,17 +1,18 @@
 {
-  flake.homeModules.kybe = { pkgs, ... }: {
-    home.packages = with pkgs; [
-      # TODO: change back to libreoffice-qt after hydra rebuild flaky test https://hydra.nixos.org/build/358704876
-      libreoffice
+  flake.homeModules.kybe =
+    { pkgs, ... }:
+    {
+      home.packages = with pkgs; [
+        libreoffice
 
-      # Spellcheck
-      hunspell
-      hunspellDicts.de-de
-      hunspellDicts.en-us
+        # Spellcheck
+        hunspell
+        hunspellDicts.de-de
+        hunspellDicts.en-us
 
-      # hyphenation
-      hyphenDicts.de-de
-      hyphenDicts.en-us
-    ];
-  };
+        # hyphenation
+        hyphenDicts.de-de
+        hyphenDicts.en-us
+      ];
+    };
 }
