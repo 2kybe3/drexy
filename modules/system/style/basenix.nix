@@ -41,5 +41,6 @@ in
     { pkgs, inputs', ... }:
     {
       _module.args.basenix = lib pkgs;
+      home.packages = [ inputs'.basenix.packages.default ];
     };
 }

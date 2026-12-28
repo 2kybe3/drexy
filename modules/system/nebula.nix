@@ -1,22 +1,14 @@
 { inputs, ... }:
 let
   hostName = "kybe";
-  crtSecretName = "nebula-${hostName}.crt";
   keySecretName = "nebula-${hostName}.key";
 in
 {
   flake.nixosModules.system = { config, ... }: {
-    sops.secrets = {
-      ${crtSecretName} = {
-        sopsFile = "${inputs.infra}/nebula/store/${hostName}/cert.crt";
-        owner = config.services.nebula.networks.kybe.group;
-        format = "binary";
-      };
-      ${keySecretName} = {
-        sopsFile = "${inputs.infra}/nebula/store/${hostName}/cert.key";
-        owner = config.services.nebula.networks.kybe.group;
-        format = "binary";
-      };
+    sops.secrets.${keySecretName} = {
+      sopsFile = "${inputs.infra}/nebula/store/${hostName}/cert.key";
+      owner = config.services.nebula.networks.kybe.group;
+      format = "binary";
     };
 
     services.nebula.networks.kybe = {
@@ -36,7 +28,7 @@ in
 
       # cert
       ca = "${inputs.infra}/nebula/ca.crt";
-      cert = config.sops.secrets.${crtSecretName}.path;
+      cert = "${inputs.infra}/nebula/store/${hostName}/cert.crt";
       key = config.sops.secrets.${keySecretName}.path;
     };
 
