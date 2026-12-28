@@ -27,7 +27,7 @@ in
       ];
 
       # cert
-      ca = "${inputs.infra}/nebula/ca.crt";
+      ca = "${inputs.infra}/nebula/ca/ca.crt";
       cert = "${inputs.infra}/nebula/store/${hostName}/cert.crt";
       key = config.sops.secrets.${keySecretName}.path;
     };
