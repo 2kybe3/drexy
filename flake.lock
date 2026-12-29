@@ -278,11 +278,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1798497469,
-        "narHash": "sha256-JD/hPt08QSXgvU0gMcC028gBB+O5ZdGXiSFxThZk5SU=",
+        "lastModified": 1798506746,
+        "narHash": "sha256-6Aq5/T4mJcl7CZRyFCzw8PnacVZhWo2vuvElmkWxviY=",
         "ref": "refs/heads/main",
-        "rev": "cc39c2e604a004344aab99c1567bb75abc1fe4a1",
-        "revCount": 500,
+        "rev": "2e94430ebd936c9a88decc0ca0e80ce0e0c9c99b",
+        "revCount": 501,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
