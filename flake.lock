@@ -228,11 +228,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798573129,
-        "narHash": "sha256-+akzL40jdH0rJhOE1eeWabsnyaHXvb7yHxktn0v2xb4=",
+        "lastModified": 1798600324,
+        "narHash": "sha256-vrKkGYfUm3oPQJMbPNaSaJgMY5vc8FnmfkAmEY7L2Bc=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
+        "rev": "8f0de8fd48aba2406b21f8b00e989374415726c8",
         "type": "github"
       },
       "original": {
@@ -278,11 +278,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1798591139,
-        "narHash": "sha256-0c/1oXSj4fA5sqvoBxJF/wJjxgpO2/mIDnevgI/8OkE=",
+        "lastModified": 1798596396,
+        "narHash": "sha256-jwUn4WLKTEYvlPpkDqjzn1wa8NnkY0djNbRj3x6ASR0=",
         "ref": "refs/heads/main",
-        "rev": "feeb818b8ee2be4bc949d5aa5a491d8aebd27e04",
-        "revCount": 508,
+        "rev": "4bb1a8560ac0129ee8b2766ca1b9b9b044923ea2",
+        "revCount": 509,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/infra.git"
       },
