@@ -86,7 +86,7 @@
     # references
 
     infra = {
-      url = "git+https://git.kybe.xyz/2kybe3/infra.git";
+      url = "git+ssh://gitc.kybe.xyz/2kybe3/infra.git";
       flake = false;
     };
 
