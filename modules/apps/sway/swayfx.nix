@@ -25,30 +25,35 @@
 
         checkConfig = false;
 
-        extraConfig = with basenix.colors; ''
-          blur enable
-          blur_xray disable
-          blur_passes 2
-          blur_radius 1
+        extraConfig =
+          with basenix.colors;
+          ''
+            blur enable
+            blur_xray disable
+            blur_passes 2
+            blur_radius 1
 
-          default_dim_inactive 0.4
+            default_dim_inactive 0.4
 
-          smart_gaps on
+            smart_gaps on
 
-          gaps outer 2
-          gaps inner 3
+            gaps outer 2
+            gaps inner 3
 
-          smart_borders on
+            smart_borders on
 
-          default_border pixel 1
-          default_floating_border pixel 1
+            default_border pixel 1
+            default_floating_border pixel 1
+          ''
+          # client.<class> <border> <background> <text>
+          + ''
 
-          client.focused_inactive ${base05} ${base02} ${base05}
-          client.unfocused ${base05} ${base02} ${base05}
-          client.focused ${base05} ${base05} ${base05}
+            client.focused_inactive ${base01} ${base00} ${base05}
+            client.unfocused ${base01} ${base00} ${base05}
+            client.focused ${base05} ${base00} ${base05}
 
-          seat * hide_cursor 3000
-        '';
+            seat * hide_cursor 3000
+          '';
 
         config = {
           inherit modifier;
